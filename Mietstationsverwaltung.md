@@ -43,7 +43,8 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
    ```bash
    docker compose up -d
 4. Nun können Sie im browser unter http://localhost:8080/ die Webseite erreichen
-5. Die vordefinierten User sind test@test.de mit dem Passwort test
+5. Die vordefinierten User sind "test@test.de" mit dem Passwort "test"
+6. Die Datenbank ist bereits mit einigen dummy Daten gefüllt, mit welchen die Webseite erkundet werden kann
 
 ## Technologie-Stack
 - **Frontend: Flask
@@ -53,5 +54,7 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 
 ## Mitwirkende
 Nico Dahlhaus
+
 Fabian 
+
 Yakup Kaya
