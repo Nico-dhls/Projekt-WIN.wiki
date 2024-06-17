@@ -59,4 +59,4 @@ Um einen Mitarbeiter einer Mietstation zuzuweisen:
 
 ---
 
-Zurück zur [Hauptseite](./Home.md)
+Zurück zur [Hauptseite](./Autovermietungsverwaltung.md)
