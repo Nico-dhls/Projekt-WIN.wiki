@@ -59,4 +59,4 @@ Um einen Mitarbeiter einer Mietstation zuzuweisen:
 
 ---
 
-Zurück zur [Hauptseite](./Autovermietungsverwaltung.md)
+Zurück zur [Hauptseite](https://github.com/MultiKnacker/Projekt-WIN/wiki/Autovermietungsverwaltung)
