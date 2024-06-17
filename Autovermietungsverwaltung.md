@@ -50,7 +50,7 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 - **Frontend: Flask
 - **Backend: Flask
 - **Datenbank: MongoDB
-- ''Stile: Bootstrap css
+- **Stile: Bootstrap css
 
 ## Mitwirkende
 Nico Dahlhaus
