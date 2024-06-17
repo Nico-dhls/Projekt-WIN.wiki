@@ -37,7 +37,7 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 
 1. Klonen Sie das Repository:
    ```bash
-   git clone https://github.com/MultiKnacker/Projekt-WIN```
+   git clone https://github.com/MultiKnacker/Projekt-WIN
 2. Installieren Sie docker desktop oder docker
 3. Navigieren Sie in das Projekt root Verzeichnis und führen sie folgendes aus:
    ```bash
