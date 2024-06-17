@@ -42,7 +42,7 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 3. Navigieren Sie in das Projekt root Verzeichnis und führen sie folgendes aus:
    ```bash
    docker compose up -d
-4. Nun können Sie im browser unter http://localhost:8080/ die Webseite erreichen
+4. Nun können Sie im browser unter http://localhost:8080/ die Webseite erreichen. Der Port kann in der docker-compose.yaml Datei auch beliebig eingestellt werden. Er muss aber frei sein.
 5. Die vordefinierten User sind "test@test.de" mit dem Passwort "test"
 6. Die Datenbank ist bereits mit einigen dummy Daten gefüllt, mit welchen die Webseite erkundet werden kann
 
