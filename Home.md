@@ -53,7 +53,7 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 - **Stile: Bootstrap css
 
 ## Mitwirkende
-Nico Dahlhaus
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
 
 Fabian 
 
