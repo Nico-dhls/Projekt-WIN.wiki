@@ -1,2 +1,0 @@
-### Mitwirkende
-- @KnusperKing
