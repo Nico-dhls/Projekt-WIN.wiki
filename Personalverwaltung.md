@@ -12,8 +12,8 @@ Um einen neuen Mitarbeiter hinzuzufügen, folgen Sie diesen Schritten:
 
 1. Navigieren Sie zur Personalverwaltungsseite.
 2. Klicken Sie auf die Schaltfläche "Mitarbeiter hinzufügen".
-3. Füllen Sie das Formular mit den notwendigen Informationen aus, einschließlich Name, Kontaktdaten, Rolle und zugewiesene Station.
-4. Klicken Sie auf "Speichern", um den neuen Mitarbeiter hinzuzufügen.
+3. Füllen Sie das Formular mit den notwendigen Informationen aus, einschließlich Name, Kontaktdaten, Rolle/Job und zugewiesene Station.
+4. Klicken Sie auf "Speichern", um den neuen Mitarbeiter hinzuzufügen, oder Abbrechen um den Vorgang zu beenden und die eingegebenen daten zu verwerfen.
 
 ### Personal entfernen
 
@@ -58,5 +58,6 @@ Um einen Mitarbeiter einer Mietstation zuzuweisen:
 - Stellen Sie sicher, dass die Kontaktdaten und die zugewiesene Station regelmäßig aktualisiert werden, um eine reibungslose Kommunikation und Verwaltung zu gewährleisten.
 
 ---
-
+## Verantwortliche
+- Nico Dahlhaus
 Zurück zur [Hauptseite](https://github.com/MultiKnacker/Projekt-WIN/wiki/Autovermietungsverwaltung)
