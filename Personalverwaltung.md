@@ -60,4 +60,5 @@ Um einen Mitarbeiter einer Mietstation zuzuweisen:
 ---
 ## Verantwortliche
 - Nico Dahlhaus
+
 Zurück zur [Hauptseite](https://github.com/MultiKnacker/Projekt-WIN/wiki/Autovermietungsverwaltung)
