@@ -12,7 +12,9 @@ Um einen neuen Mitarbeiter hinzuzufügen, folgen Sie diesen Schritten:
 
 1. Navigieren Sie zur Personalverwaltungsseite.
 2. Klicken Sie auf die Schaltfläche "Mitarbeiter hinzufügen".
-3. Füllen Sie das Formular mit den notwendigen Informationen aus, einschließlich Name, Kontaktdaten, Rolle/Job und zugewiesene Station.
+![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/2cd06a6b-899a-445b-ad75-9f59c91b163f)
+3. Füllen Sie das Formular mit den notwendigen Informationen aus, einschließlich Name, Kontaktdaten, Rolle/Job und zugewiesene Station. Achten Sie hierbei auf die Korrektheit der Straßennamen und Postleitzahl.
+![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/9007e46f-3d79-451c-b9c1-2083d988b4f3)
 4. Klicken Sie auf "Speichern", um den neuen Mitarbeiter hinzuzufügen, oder Abbrechen um den Vorgang zu beenden und die eingegebenen daten zu verwerfen.
 
 ### Personal entfernen
