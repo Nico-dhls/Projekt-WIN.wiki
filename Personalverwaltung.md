@@ -52,8 +52,12 @@ Um die Daten eines Mitarbeiters zu bearbeiten:
 Um nach bestimmten Mitarbeitern zu suchen:
 
 1. Nutzen Sie die Suchleiste oben auf der Personalverwaltungsseite.
-2. Geben Sie den Namen, die Rolle oder andere relevante Informationen des Mitarbeiters ein.
+2. Geben Sie den Namen, die Rolle oder andere relevante Informationen des Mitarbeiters ein und wählen Sie im Dropdown Menü, nach welchem Kriterium Sie suchen möchten.
 3. Die Liste der Mitarbeiter wird entsprechend gefiltert, um Ihre Suchkriterien zu erfüllen.
+![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/f523693a-712b-4b8a-aba4-ebfde5500f12)
+
+4. Mit dem Button neben der Suchleiste können sie die Suche auch zurücksetzen. Alternativ können Sie auch das Suchfeld leeren und Enter drücken bzw. auf Suchen klicken.
+
 
 ### Personal zuweisen
 
@@ -63,6 +67,8 @@ Um einen Mitarbeiter einer Mietstation zuzuweisen:
 2. Suchen Sie den Mitarbeiter, dem Sie eine Station zuweisen möchten.
 3. Klicken Sie auf die Schaltfläche "Bearbeiten" neben dem entsprechenden Mitarbeiter.
 4. Wählen Sie im Formular die entsprechende Mietstation aus.
+![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/34b3a46a-13e1-4917-92a9-fa3888f67576)
+
 5. Klicken Sie auf "Speichern", um die Zuweisung zu bestätigen.
 
 ## Tipps und Tricks
