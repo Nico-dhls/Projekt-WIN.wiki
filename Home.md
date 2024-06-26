@@ -47,10 +47,10 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 6. Die Datenbank ist bereits mit einigen dummy Daten gefüllt, mit welchen die Webseite erkundet werden kann
 
 ## Technologie-Stack
-- **Frontend:** <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" width="30" />
-- **Backend:** <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" width="30" />
-- **Datenbank:** <img src="https://webimages.mongodb.com/_com_assets/cms/kuyjf3vea2hg34taa-horizontal_default_slate_blue.svg?auto=format%252Ccompress" width="30" />
-- **Stile:** <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg" width="30" />
+- **Frontend:** <img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/4119a4ea-8b84-4c9c-be33-378c5f91a6f8" width="70" />
+- **Backend:** - **Frontend:** <img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/4119a4ea-8b84-4c9c-be33-378c5f91a6f8" width="70" />
+- **Datenbank:** <img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/df5418a6-850d-4660-a8d2-609766a225ca" width="100" />
+- **Stile:** <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg" width="30" /> Bootstrap
 
 ## Mitwirkende
 Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
