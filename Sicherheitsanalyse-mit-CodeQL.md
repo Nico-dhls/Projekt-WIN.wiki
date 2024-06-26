@@ -87,7 +87,7 @@ Nachdem die aufgelisteten Fehler manuell im Quellcode behandelt wurden, sieht da
 
 ![Nach der Fehlerbehandlung](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/00b7bab9-34dc-459d-9afa-7b4fc6aa8938)
 
-Es ist noch ein Alarm zu sehen, dieser ist allerdings nur darauf zurückzuführen, dass Flask im Debug modus läuft, was aktuell allerdings nicht schlimm ist, da das Projekt noch WIP ist.
+Es ist noch ein Alarm zu sehen, dieser ist allerdings nur darauf zurückzuführen, dass Flask im Debug modus läuft, was aktuell allerdings nicht schlimm ist, da das Projekt noch WIP ist. Die aktuellen Sicherheitslücken können Sie [hier](https://github.com/MultiKnacker/Projekt-WIN/security/code-scanning) sehen.
 
 ## Fazit
 Durch die Integration von CodeQL in GitHub können Sie regelmäßig Sicherheitsanalysen Ihres Codes durchführen und Sicherheitslücken frühzeitig erkennen und beheben. Dies trägt erheblich zur Sicherheit und Qualität Ihres Projekts bei.
