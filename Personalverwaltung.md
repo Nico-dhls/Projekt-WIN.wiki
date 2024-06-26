@@ -42,6 +42,8 @@ Um die Daten eines Mitarbeiters zu bearbeiten:
 1. Navigieren Sie zur Liste der Mitarbeiter.
 2. Suchen Sie den Mitarbeiter, den Sie bearbeiten möchten.
 3. Klicken Sie auf die Schaltfläche "Bearbeiten" neben dem entsprechenden Mitarbeiter.
+![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/461bf745-df60-4332-b8b2-06cb12cec879)
+
 4. Aktualisieren Sie die Informationen im angezeigten Formular.
 5. Klicken Sie auf "Speichern", um die Änderungen zu übernehmen.
 
