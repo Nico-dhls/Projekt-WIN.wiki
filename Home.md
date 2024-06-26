@@ -49,7 +49,7 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 ## Technologie-Stack
 - **Frontend:** <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" width="30" />
 - **Backend:** <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" width="30" />
-- **Datenbank:** <img src="https://upload.wikimedia.org/wikipedia/en/4/45/MongoDB-Logo.svg" width="30" />
+- **Datenbank:** <img src="https://webimages.mongodb.com/_com_assets/cms/kuyjf3vea2hg34taa-horizontal_default_slate_blue.svg?auto=format%252Ccompress" width="30" />
 - **Stile:** <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg" width="30" />
 
 ## Mitwirkende
