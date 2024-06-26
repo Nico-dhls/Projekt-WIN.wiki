@@ -25,9 +25,11 @@ Um einen Mitarbeiter zu entfernen:
 2. Suchen Sie den Mitarbeiter, den Sie entfernen möchten.
 
 ![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/461bf745-df60-4332-b8b2-06cb12cec879)
+
 3. Klicken Sie auf die Schaltfläche "Kündigen" neben dem entsprechenden Mitarbeiter.
 
 ![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/0268ae2f-036a-42bd-ae32-12ed1c640060)
+
 4. Bestätigen Sie die Entfernung im Popup-Fenster.
 
 ![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/07b6a278-56b5-4955-b9d5-32f87fbd8b2f)
