@@ -66,7 +66,8 @@ jobs:
 ### Schritt 3: Workflow ausführen
 Nachdem der Workflow hinzugefügt wurde, wird er automatisch bei jedem Push oder Pull Request auf den definierten Branches ausgeführt.
 
-![Workflow ausführung](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/5b76a45f-0d84-46a7-b7f4-8246d33e4e73)
+![Workflow ausführung](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/8faa81c2-1e7a-4935-bc6c-d1859612b291)
+
 
 ## Ergebnisse der Analyse anzeigen
 Nach der Ausführung des Workflows können die Ergebnisse der CodeQL-Analyse direkt auf GitHub angezeigt werden.
@@ -81,6 +82,12 @@ Nach der Ausführung des Workflows können die Ergebnisse der CodeQL-Analyse dir
 Überprüfen Sie die aufgeführten Sicherheitswarnungen und beheben Sie diese im Code. Jede Warnung enthält detaillierte Informationen und Vorschläge zur Behebung.
 
 ![Behandlung der Ergebnisse](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/528b2908-d71b-4da6-b10d-7751a38bb2e7)
+
+Nachdem die aufgelisteten Fehler manuell im Quellcode behandelt wurden, sieht das Ergebnis deutlich anders aus:
+
+![Nach der Fehlerbehandlung](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/00b7bab9-34dc-459d-9afa-7b4fc6aa8938)
+
+Es ist noch ein Alarm zu sehen, dieser ist allerdings nur darauf zurückzuführen, dass Flask im Debug modus läuft, was aktuell allerdings nicht schlimm ist, da das Projekt noch WIP ist.
 
 ## Fazit
 Durch die Integration von CodeQL in GitHub können Sie regelmäßig Sicherheitsanalysen Ihres Codes durchführen und Sicherheitslücken frühzeitig erkennen und beheben. Dies trägt erheblich zur Sicherheit und Qualität Ihres Projekts bei.
