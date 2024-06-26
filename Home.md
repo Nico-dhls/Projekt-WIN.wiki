@@ -47,10 +47,10 @@ Um das Projekt lokal zu installieren, führen Sie bitte die folgenden Schritte a
 6. Die Datenbank ist bereits mit einigen dummy Daten gefüllt, mit welchen die Webseite erkundet werden kann
 
 ## Technologie-Stack
-- **Frontend: Flask
-- **Backend: Flask
-- **Datenbank: MongoDB
-- **Stile: Bootstrap css
+- **Frontend:** Flask
+- **Backend:** Flask
+- **Datenbank:** MongoDB
+- **Stile:** Bootstrap css
 
 ## Mitwirkende
 Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
