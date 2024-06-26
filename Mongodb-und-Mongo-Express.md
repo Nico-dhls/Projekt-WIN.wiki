@@ -127,3 +127,97 @@ const vehicles = [
 ];
 db.vehicle.insertMany(vehicles);
 ```
+
+**Zentralen hinzufügen**:
+
+```javascript
+const centrals = [
+  { _id: ObjectId(), name: 'Zentrale Hamburg', location: 'Flughafen', streetname: 'Herberstraße 20', region: 'Hamburg', zipcode: '20359', rent: 1000.00, employees: [employees[0]._id, employees[1]._id, employees[2]._id, employees[3]._id, employees[4]._id, employees[5]._id], vehicles: [vehicles[0]._id, vehicles[1]._id, vehicles[2]._id, vehicles[3]._id, vehicles[4]._id] },
+  { _id: ObjectId(), name: 'Zentrale Berlin', location: 'Bahnhof', streetname: 'Bahnhofstraße 1', region: 'Berlin', zipcode: '10115', rent: 1200.00, employees: [employees[6]._id, employees[7]._id, employees[8]._id, employees[9]._id, employees[10]._id, employees[11]._id], vehicles: [vehicles[0]._id, vehicles[1]._id, vehicles[2]._id] },
+  { _id: ObjectId(), name: 'Zentrale München', location: 'Stadtzentrum', streetname: 'Marienplatz 8', region: 'München', zipcode: '80331', rent: 1500.00, employees: [employees[12]._id, employees[13]._id, employees[14]._id, employees[15]._id, employees[16]._id, employees[17]._id], vehicles: [vehicles[1]._id, vehicles[2]._id, vehicles[3]._id] },
+  { _id: ObjectId(), name: 'Zentrale Köln', location: 'Innenstadt', streetname: 'Ettore-Bugatti-Straße 1', region: 'Köln', zipcode: '51149', rent: 900.00, employees: [employees[18]._id, employees[19]._id, employees[20]._id, employees[21]._id, employees[22]._id, employees[23]._id], vehicles: [vehicles[2]._id, vehicles[3]._id, vehicles[4]._id] },
+  { _id: ObjectId(), name: 'Zentrale Frankfurt', location: 'Innenstadt', streetname: 'Am Burghof 55', region: 'Frankfurt', zipcode: '60437', rent: 1300.00, employees: [employees[24]._id, employees[25]._id, employees[26]._id, employees[27]._id, employees[28]._id, employees[29]._id], vehicles: [vehicles[0]._id, vehicles[4]._id] }
+];
+db.central.insertMany(centrals);
+```
+
+**Kunden hinzufügen**:
+
+```javascript
+const customers = [
+  { _id: ObjectId(), lastname: 'Hansen', firstname: 'Claus', phonenumber: '0123456789', email: 'claus.hansen@example.com', address: 'Musterstraße 1', driving_license: 'A12345678' },
+  { _id: ObjectId(), lastname: 'Meier', firstname: 'Anna', phonenumber: '0987654321', email: 'anna.meier@example.com', address: 'Beispielweg 2', driving_license: 'B87654321' },
+  { _id: ObjectId(), lastname: 'Schneider', firstname: 'Julia', phonenumber: '0123987654', email: 'julia.schneider@example.com', address: 'Testallee 3', driving_license: 'C12398765' },
+  { _id: ObjectId(), lastname: 'Fischer', firstname: 'Peter', phonenumber: '0987123456', email: 'peter.fischer@example.com', address: 'Demoweg 4', driving_license: 'D09871234' },
+  { _id: ObjectId(), lastname: 'Weber', firstname: 'Maria', phonenumber: '0123678901', email: 'maria.weber@example.com', address: 'Prüfstraße 5', driving_license: 'E01236789' }
+];
+db.customer.insertMany(customers);
+```
+
+**Mietverträge hinzufügen**:
+
+```javascript
+const rentalagreements = [
+  { _id: 1, recieves: "20-06-2020", returned: "30-06-2020", discount: 10, vehicles: [vehicles[1]._id], centrals: [centrals[1]._id], customers: [customers[1]._id] },
+  { _id: 2, recieves: "15-07-2020", returned: "25-07-2020", discount: 5, vehicles: [vehicles[2]._id], centrals: [centrals[2]._id], customers: [customers[2]._id] },
+  { _id: 3, recieves: "01-08-2020", returned: "10-08-2020", discount: 15, vehicles: [vehicles[3]._id], centrals: [centrals[3]._id], customers: [customers[3]._id] },
+  { _id: 4, recieves: "05-09-2020", returned: "15-09-2020", discount: 20, vehicles: [vehicles[4]._id], centrals: [centrals[4]._id], customers: [customers[4]._id] },
+  { _id: 5, recieves: "10-10-2020", returned: "20-10-2020", discount: 10, vehicles: [vehicles[0]._id], centrals: [centrals[0]._id], customers: [customers[0]._id] }
+];
+db.rentalagreement.insertMany(rentalagreements);
+```
+
+**Fahrzeugkosten hinzufügen**:
+
+```javascript
+const vehicle_costs = [
+  { _id: ObjectId(), vehicle_id: vehicles[0]._id, cost_type: 'Wartung', amount: 300.00, date: "01-05-2020" },
+  { _id: ObjectId(), vehicle_id: vehicles[1]._id, cost_type: 'Versicherung', amount: 120.00, date: "15-06-2020" },
+  { _id: ObjectId(), vehicle_id: vehicles[2]._id, cost_type: 'Reparatur', amount: 500.00, date: "20-07-2020" },
+  { _id: ObjectId(), vehicle_id: vehicles[3]._id, cost_type: 'Kraftstoff', amount: 60.00, date: "10-08-2020" },
+  { _id: ObjectId(), vehicle_id: vehicles[4]._id, cost_type: 'Steuern', amount: 100.00, date: "05-09-2020" }
+];
+db.vehicle_costs.insertMany(vehicle_costs);
+```
+
+**Systemadministratoren hinzufügen**:
+
+```javascript
+const sys_admins = [
+  { _id: 1, username: 'admin', email: 'admin@admin.de', password: 'hashed_password' },
+  { _id: 2, username: 'test', email: 'test@test.de', password: 'hashed_password' }
+];
+db.sys_admins.insertMany(sys_admins);
+```
+
+## Berechnungen und Zusatzinformationen
+
+Das Skript enthält auch Funktionen zur Berechnung von Werten und zur Bereitstellung zusätzlicher Informationen:
+
+**Berechnung der täglichen Kosten basierend auf dem Fahrzeugtyp**:
+
+```javascript
+function calculateCostPerDay(vehicleType) {
+  switch (vehicleType) {
+    case 'PKW':
+      return Math.floor(Math.random() * (150 - 50 + 1)) + 50; // Zufällig zwischen 50-150
+    case 'LKW':
+      return Math.floor(Math.random() * (600 - 250 + 1)) + 250; // Zufällig zwischen 250-600
+    case 'Transporter':
+      return Math.floor(Math.random() * (180 - 20 + 1)) + 20; // Zufällig zwischen 20-180
+    default:
+      return 0;
+  }
+}
+vehicles.forEach(vehicle => {
+  vehicle.costPerDay = calculateCostPerDay(vehicle.vehicletype);
+});
+```
+
+**Initialisierung des Zufallsgenerators für Fahrzeugkosten**:
+
+```javascript
+vehicle_costs.forEach(cost => {
+  cost.amount = Math.floor(Math.random() * (500 - 50 + 1)) + 50; // Zufällig zwischen 50-500
+});
+```
