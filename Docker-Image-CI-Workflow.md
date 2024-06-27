@@ -112,17 +112,17 @@ Zum Abschluss werden Tests auf dem Docker-Image ausgeführt, um sicherzustellen,
 
 <details>
 <summary>Workflow Übersicht</summary>
-<img src="path/to/screenshot1.png" alt="Workflow Übersicht">
+<img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/02a9ddd8-4d9e-4550-84fd-3c0c35ad24bb" alt="Workflow Übersicht">
 </details>
 
 <details>
 <summary>Build Schritt</summary>
-<img src="path/to/screenshot2.png" alt="Build Schritt">
+<img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/b4a64cf4-1946-49d9-a816-e41f771925c4" alt="Build Schritt">
 </details>
 
 <details>
 <summary>Tests Ausführen</summary>
-<img src="path/to/screenshot3.png" alt="Tests Ausführen">
+<img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/54b0f94e-0da6-433a-9a9d-aa16f288a6b4" alt="Tests Ausführen">
 </details>
 
 ## Fazit
