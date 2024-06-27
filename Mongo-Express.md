@@ -49,3 +49,6 @@ Mongo Express bietet viele weitere nützliche Funktionen wie das Ausführen von 
 - **Ressourcen überwachen**: Überwachen Sie die Leistung Ihrer MongoDB-Instanz, insbesondere wenn Sie mit großen Datenmengen arbeiten.
 
 Nutzen Sie Mongo Express, um Ihre MongoDB-Datenbanken effizient und benutzerfreundlich zu verwalten.
+
+## Autor
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
