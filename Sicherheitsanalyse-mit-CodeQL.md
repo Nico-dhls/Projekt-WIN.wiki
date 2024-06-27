@@ -92,6 +92,5 @@ Es ist noch ein Alarm zu sehen, dieser ist allerdings nur darauf zurückzuführe
 ## Fazit
 Durch die Integration von CodeQL in GitHub können Sie regelmäßig Sicherheitsanalysen Ihres Codes durchführen und Sicherheitslücken frühzeitig erkennen und beheben. Dies trägt erheblich zur Sicherheit und Qualität Ihres Projekts bei.
 
----
-
-Bitte fügen Sie die entsprechenden Screenshots an den markierten Stellen hinzu, um die Anleitung visuell zu unterstützen.
+## Autor
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
