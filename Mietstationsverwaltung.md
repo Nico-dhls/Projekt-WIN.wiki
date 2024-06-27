@@ -54,3 +54,6 @@ Die Startseite zeigt eine Liste aller Mietstationen mit den folgenden Attributen
 ## Fazit
 Diese Webseite bietet eine umfassende Verwaltung der Mietstationen unserer Autovermietung. Sie ermöglicht das Hinzufügen, Bearbeiten und Entfernen von Mietstationen sowie eine effiziente Suchfunktion, um Mietstationen schnell und einfach zu finden.
 
+## Autor
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
+Fabian Shalk
