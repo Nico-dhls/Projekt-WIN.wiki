@@ -15,3 +15,6 @@ Bei der Registrierung eines neuen Accounts achten Sie bitte darauf, eine valide 
 Nun können Sie sich mit Ihrem erstellten Account einloggen und werden automatisch auf die Mietstationsverwaltung weitergeleitet.
 
 ![image](https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/9b18fdbb-40d0-45b5-861b-31127e07d855)
+
+## Autor
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
