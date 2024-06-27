@@ -94,3 +94,6 @@ Um einen Mitarbeiter einer Mietstation zuzuweisen:
 - Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
 
 Zurück zur [Hauptseite](https://github.com/MultiKnacker/Projekt-WIN/wiki/Autovermietungsverwaltung)
+
+## Autor
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
