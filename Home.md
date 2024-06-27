@@ -58,3 +58,6 @@ Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
 Fabian 
 
 Yakup Kaya
+
+## Autor
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
