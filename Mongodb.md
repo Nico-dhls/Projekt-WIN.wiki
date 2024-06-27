@@ -221,3 +221,6 @@ vehicle_costs.forEach(cost => {
   cost.amount = Math.floor(Math.random() * (500 - 50 + 1)) + 50; // Zufällig zwischen 50-500
 });
 ```
+
+## Autor
+Nico Dahlhaus [KnusperKing](https://github.com/MultiKnacker)
