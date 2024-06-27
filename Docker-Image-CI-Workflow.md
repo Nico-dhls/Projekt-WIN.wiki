@@ -125,6 +125,11 @@ Zum Abschluss werden Tests auf dem Docker-Image ausgeführt, um sicherzustellen,
 <img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/54b0f94e-0da6-433a-9a9d-aa16f288a6b4" alt="Tests Ausführen">
 </details>
 
+<details>
+<summary>Images auf Dockerhub</summary>
+<img src="https://github.com/MultiKnacker/Projekt-WIN/assets/79873703/3497e8e2-ab0b-40ba-986d-8f16337053bf" alt="Tests Ausführen">
+</details>
+
 ## Fazit
 
 Der Docker Image CI Workflow in GitHub Actions ermöglicht eine nahtlose und automatisierte Pipeline für das Erstellen, Testen und Bereitstellen von Docker-Images. Durch die Nutzung von GitHub Secrets wird die Sicherheit bei der Verwaltung von Anmeldedaten gewährleistet.
