@@ -129,7 +129,7 @@ Die Personalverwaltung ermöglicht es Ihnen, Mitarbeiter hinzuzufügen, zu entfe
 ## Verantwortliche
 <p>Nico Dahlhaus <a href="https://github.com/MultiKnacker" target="_blank">KnusperKing</a></p>
 
-<p>Zurück zur <a href="https://github.com/MultiKnacker/Projekt-WIN/wiki/Autovermietungsverwaltung" target="_blank">Hauptseite</a></p>
+<p>Zurück zur <a href="https://github.com/MultiKnacker/Projekt-WIN/wiki" target="_blank">Hauptseite</a></p>
 
 ## Autor
 <p>Nico Dahlhaus <a href="https://github.com/MultiKnacker" target="_blank">KnusperKing</a></p>
