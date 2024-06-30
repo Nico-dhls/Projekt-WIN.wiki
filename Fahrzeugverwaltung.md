@@ -126,10 +126,8 @@ Die Fahrzeugverwaltung ermöglicht es Ihnen, Fahrzeuge hinzuzufügen, zu entfern
 
 <hr>
 
-## Verantwortliche
-<p>Yakup Kaya <a href="https://github.com/Kaya42" target="_blank">Crosse42</a></p>
-
-<p>Zurück zur <a href="https://github.com/MultiKnacker/Projekt-WIN/wiki" target="_blank">Hauptseite</a></p>
 
 ## Autor
 <p>Yakup Kaya <a href="https://github.com/Kaya42" target="_blank">Crosse42</a></p>
+
+<p>Zurück zur <a href="https://github.com/MultiKnacker/Projekt-WIN/wiki" target="_blank">Hauptseite</a></p>
